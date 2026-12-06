@@ -1,29 +1,13 @@
 # Japan-Reisekarte 2027
 
-Die vollständige interaktive Karte enthält:
+Die Website enthält eine interaktive Karten-Startseite, eine Tagesübersicht und eine eigene Detailseite für jeden Reisetag vom 15.05. bis 30.05.2027. Auf jeder Tagesseite stehen Programm, Strecke, Fahrzeit, Entfernung, Maut/ETC, Parken, Pausen, Hinweise für das 5-jährige Kind und ein Feld für eigene Notizen. Die Notizen werden lokal im Browser gespeichert.
 
-- Leaflet-Karte mit OpenStreetMap
-- nummerierte Stationen von Tokio bis Kansai Airport
-- farbige Routen für Zug/Shinkansen und Mietwagen
-- Popups mit Datum, Nächten, Highlights, Fahrzeit, Verkehrsmittel und Kindertipp
-- Wikimedia-Commons-Fotos in den Popups
-- Tagesübersicht Tag 1–14 mit Entfernungen und Fahrzeiten
+**Website direkt öffnen:**
 
-## Karte direkt öffnen
+https://raw.githack.com/seibchristian/japan-reisekarte-2027/main/index.html
 
-[Interaktive Karte starten](https://raw.githack.com/seibchristian/japan-reisekarte-2027/main/index.html)
+Alternative Vorschau:
 
-Falls dieser Renderer blockiert wird, steht hier eine zweite Vorschau bereit:
+https://cdn.jsdelivr.net/gh/seibchristian/japan-reisekarte-2027@main/index.html
 
-[Alternative Karten-Vorschau](https://cdn.jsdelivr.net/gh/seibchristian/japan-reisekarte-2027@main/index.html)
-
-## Reiseangaben
-
-- Reisezeitraum: 15.–30.05.2027
-- 3 Erwachsene inklusive Vater eines Mitreisenden und 1 Kind, 5 Jahre
-- Anreise ab Wien
-- Route: Tokio → Hakone → Matsumoto → Takayama → Kyoto → Osaka → Kansai Airport
-- Rückflug ab Osaka Kansai International Airport (KIX)
-- Danach Weiterreise nach Italien
-
-Fahrzeiten und Entfernungen sind ungefähre Reiseplanungswerte. Kartenmaterial © OpenStreetMap-Mitwirkende; Fotos aus Wikimedia Commons.
+Die Reise führt von Tokio über Hakone, Matsumoto, Takayama, Kyoto und Osaka zum Kansai Airport. Kartenmaterial © OpenStreetMap; Fotos aus Wikimedia Commons. Fahrzeiten, Entfernungen und Mautbeträge sind Näherungswerte.
