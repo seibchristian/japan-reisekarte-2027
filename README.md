@@ -6,6 +6,10 @@ Die Website enthält eine interaktive Karten-Startseite, eine Tagesübersicht un
 
 https://raw.githack.com/seibchristian/japan-reisekarte-2027/main/index.html
 
+**HTML-Datei aus GitHub herunterladen:**
+
+https://raw.githubusercontent.com/seibchristian/japan-reisekarte-2027/main/japan-reisekarte-2027.html
+
 Alternative Vorschau:
 
 https://cdn.jsdelivr.net/gh/seibchristian/japan-reisekarte-2027@main/index.html
