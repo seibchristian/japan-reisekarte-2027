@@ -1,6 +1,6 @@
 # Japan-Reisekarte 2027
 
-Die Website enthält eine interaktive Karten-Startseite, eine Tagesübersicht und eine eigene Detailseite für jeden Reisetag vom 15.05. bis 28.05.2027. Auf jeder Tagesseite stehen Programm, Strecke, Fahrzeit, Entfernung, Maut/ETC, Parken, Pausen, Hinweise für das 5-jährige Kind, Restaurant-Empfehlungen, kinderfreundliche Aktivitäten und ein Feld für eigene Notizen. Die Notizen werden lokal im Browser gespeichert.
+Die Website enthält eine interaktive Karten-Startseite, eine Tagesübersicht und eine eigene Detailseite für jeden Reisetag vom 15.05. bis 28.05.2027. Auf jeder Tagesseite stehen Programm, Strecke, Fahrzeit, Entfernung, Maut/ETC, Parken, Pausen, Hinweise für das 5-jährige Kind, Restaurant-Empfehlungen, kinderfreundliche Aktivitäten und ein Feld für eigene Notizen. Die Notizen werden lokal im Browser gespeichert. Die Seite enthält außerdem eine Offline-&-Daten-Seite mit installierbarem App-Cache sowie Export und Import der persönlichen Notizen, Budgetwerte und Checklisten. Ein automatischer Schreibzugriff auf GitHub ist aus Sicherheitsgründen nicht aktiviert; persönliche Zugriffstoken gehören nicht in eine öffentliche HTML-Datei.
 
 ## Aktuelle Version direkt öffnen
 
