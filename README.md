@@ -19,3 +19,5 @@ https://raw.githubusercontent.com/seibchristian/japan-reisekarte-2027/main/japan
 Die Reise führt von Tokio über Hakone, Matsumoto, Takayama, Kyoto und Osaka zum Narita International Airport (NRT). Kartenmaterial © OpenStreetMap; Fotos aus Wikimedia Commons. Fahrzeiten, Entfernungen und Mautbeträge sind Näherungswerte. Öffnungszeiten und Angebote bitte für Mai 2027 nochmals auf den offiziellen Seiten prüfen.
 
 Die Website verwendet jetzt einen zentralen `ReiseDaten`-Service mit austauschbarem `LocalStorageAdapter`; eine `FirebaseAdapter`-Schnittstelle ist vorbereitet, aber noch nicht aktiviert.
+
+Die Offline-Seite enthält eine detaillierte Synchronisationsanzeige mit Verbindungsstatus, Adapter, letzter lokaler Änderung und Umfang der gespeicherten Daten.
