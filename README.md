@@ -21,3 +21,5 @@ Die Reise führt von Tokio über Hakone, Matsumoto, Takayama, Kyoto und Osaka zu
 Die Website verwendet jetzt einen zentralen `ReiseDaten`-Service mit austauschbarem `LocalStorageAdapter`; eine `FirebaseAdapter`-Schnittstelle ist vorbereitet, aber noch nicht aktiviert.
 
 Die Offline-Seite enthält eine detaillierte Synchronisationsanzeige mit Verbindungsstatus, Adapter, letzter lokaler Änderung und Umfang der gespeicherten Daten.
+
+Die lokale Synchronisationslogik bewertet Importdateien nach Änderungszeitpunkt und Geräte-ID, schützt vor älteren Überschreibungen und führt gleichzeitige Notiz-/Checklistenänderungen lokal zusammen. Konfliktinformationen bleiben im Browser.
