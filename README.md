@@ -18,8 +18,41 @@ https://raw.githubusercontent.com/seibchristian/japan-reisekarte-2027/main/japan
 
 Die Reise führt von Tokio über Hakone, Matsumoto, Takayama, Kyoto und Osaka zum Narita International Airport (NRT). Kartenmaterial © OpenStreetMap; Fotos aus Wikimedia Commons. Fahrzeiten, Entfernungen und Mautbeträge sind Näherungswerte. Öffnungszeiten und Angebote bitte für Mai 2027 nochmals auf den offiziellen Seiten prüfen.
 
-Die Website verwendet jetzt einen zentralen `ReiseDaten`-Service mit austauschbarem `LocalStorageAdapter`; eine `FirebaseAdapter`-Schnittstelle ist vorbereitet, aber noch nicht aktiviert.
+Die Website verwendet einen zentralen `ReiseDaten`-Service mit austauschbarem `LocalStorageAdapter`; eine `FirebaseAdapter`-Schnittstelle ist vorbereitet, aber noch nicht aktiviert. Die lokale Synchronisationslogik bewertet Importdateien nach Änderungszeitpunkt und Geräte-ID, schützt vor älteren Überschreibungen und führt gleichzeitige Notiz-/Checklistenänderungen lokal zusammen. Konfliktinformationen bleiben im Browser.
 
-Die Offline-Seite enthält eine detaillierte Synchronisationsanzeige mit Verbindungsstatus, Adapter, letzter lokaler Änderung und Umfang der gespeicherten Daten.
+## Android-App mit Capacitor
 
-Die lokale Synchronisationslogik bewertet Importdateien nach Änderungszeitpunkt und Geräte-ID, schützt vor älteren Überschreibungen und führt gleichzeitige Notiz-/Checklistenänderungen lokal zusammen. Konfliktinformationen bleiben im Browser.
+Das Repository ist für eine lokale Android-App vorbereitet. Die native Android-Hülle verwendet Capacitor 8 und lädt die vorhandene Website aus dem Verzeichnis `www`. Firebase und andere Cloud-Dienste sind in dieser App-Version nicht aktiviert.
+
+### Voraussetzungen
+
+- Node.js 22 oder neuer
+- npm
+- Java JDK 21 oder neuer
+- Android Studio mit Android SDK und einem passenden Android-SDK-Platform-/Build-Tools-Paket
+- Android SDK-Pfad über Android Studio oder `ANDROID_HOME` beziehungsweise `android/local.properties`
+
+### Projekt installieren und synchronisieren
+
+```bash
+npm install
+npm run prepare:web
+npm run cap:sync
+```
+
+`prepare:web` kopiert `index.html`, PWA-Dateien und die lokalen Bilddateien reproduzierbar nach `www`. `cap:sync` überträgt diese Dateien in das Android-Projekt.
+
+### Android-Projekt öffnen oder Debug-APK bauen
+
+```bash
+npm run android:open
+npm run android:build
+```
+
+Die Debug-APK liegt nach einem erfolgreichen Build unter:
+
+```text
+android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+Für einen späteren signierten Release-Build wird zunächst ein eigenes Keystore benötigt. Die erzeugte Android-App bleibt bis zur späteren Firebase-Erweiterung vollständig lokal und offlinefähig.

@@ -1,0 +1,24 @@
+{
+  "name": "japan-reisekarte-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offlinefähiger mobiler Reiseplaner für die Japan-Reise 2027",
+  "scripts": {
+    "prepare:web": "node scripts/sync-web-assets.mjs",
+    "cap:sync": "npm run prepare:web && cap sync",
+    "android:add": "npm run prepare:web && cap add android",
+    "android:sync": "npm run cap:sync",
+    "android:open": "npm run android:sync && cap open android",
+    "android:run": "npm run android:sync && cap run android",
+    "android:build": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "android:release": "npm run android:sync && cd android && ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1",
+    "typescript": "^5.9.3"
+  }
+}
