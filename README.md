@@ -51,6 +51,8 @@ npm run android:build
 
 Eine vollständige Anleitung für den Test auf einem physischen Android-Gerät per USB-Debugging steht in [ANDROID-USB-TEST.md](ANDROID-USB-TEST.md). Sie beschreibt die Einrichtung des Geräts, ADB, APK-Installation, Offline-Tests, lokale Konfliktbehandlung und typische Fehler.
 
+Die wichtigsten Prüffälle für die lokale Offline-Synchronisation stehen in [ANDROID-OFFLINE-SYNC-CHECKLIST.md](ANDROID-OFFLINE-SYNC-CHECKLIST.md). Die Checkliste enthält Testschritte und erwartete Ergebnisse für Neustart, Flugmodus, Export/Import und lokale Konflikte.
+
 Die Debug-APK liegt nach einem erfolgreichen Build unter:
 
 ```text
